@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/matroids-branch-width. This repository is kept as a read-only archive.
+
 # Tropical circuits for matroids: branch-width decides, but the exponent is quadratic
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
